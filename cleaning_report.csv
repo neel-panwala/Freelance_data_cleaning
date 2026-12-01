@@ -1,0 +1,9 @@
+Metric,Result
+Original Rows,4
+Final Rows,4
+Original Columns,4
+Missing Values,1
+Exact Duplicate Rows,0
+Potential Duplicate Rows (Name+Age+City),2
+Standardized Columns,City
+Original Data Preserved,Yes
